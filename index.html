@@ -1,1 +1,536 @@
-<h1>Servidor de Licencias AccesoQR</h1>
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sergio David Bernal González — Ingeniero en Computación | Desarrollador Full-Stack</title>
+  <meta name="description" content="Portafolio Profesional y CV de Sergio David Bernal González, Ingeniero en Computación y Desarrollador Full-Stack en México. JavaScript, TypeScript, Python, Java, React, Node.js, PWAs e IA.">
+  <meta name="author" content="Sergio David Bernal González">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sergio David Bernal González — CV y Portafolio Full-Stack">
+  <meta property="og:description" content="Ingeniero en Computación especializado en aplicaciones web Full-Stack, PWAs Offline-First, sistemas POS e integraciones con IA.">
+  <meta property="og:url" content="https://sdbernalg004-netizen.github.io/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('cv-theme');
+        if (saved === 'dark' || (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link no-print" href="#main-content">Ir al contenido principal</a>
+
+  <!-- Barra de navegación superior -->
+  <header class="site-header no-print">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Inicio">
+        <span class="brand-badge">SB</span>
+        <span class="brand-text">Sergio Bernal</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#perfil">Perfil</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#proyectos">Experiencia y Proyectos</a>
+        <a href="#formacion">Formación</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Cambiar tema claro/oscuro" title="Cambiar tema">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+          </svg>
+        </button>
+
+        <button id="print-cv-btn" class="btn btn-primary btn-sm" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M6 9V2h12v7"></path>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+          <span>Descargar / Imprimir CV</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Encabezado principal / Hero CV -->
+    <section id="top" class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div class="hero-top">
+            <div class="status-pill no-print">
+              <span class="status-dot" aria-hidden="true"></span>
+              Disponible para proyectos y colaboraciones
+            </div>
+
+            <div class="hero-identity">
+              <div class="avatar-monogram" aria-hidden="true">SDBG</div>
+              <div>
+                <h1 class="hero-name">Sergio David Bernal González</h1>
+                <p class="hero-role">Ingeniero en Computación · Desarrollador de Software Full-Stack</p>
+              </div>
+            </div>
+
+            <div class="meta-bar">
+              <span class="meta-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                México
+              </span>
+
+              <span class="meta-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <a href="mailto:sdbernalg004@gmail.com">sdbernalg004@gmail.com</a>
+                <button id="copy-email-btn" class="copy-chip no-print" type="button" data-email="sdbernalg004@gmail.com" aria-label="Copiar correo electrónico">
+                  <span id="copy-email-label">Copiar</span>
+                </button>
+              </span>
+
+              <span class="meta-item">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61a3.18 3.18 0 0 0-1.33-1.76c-1.09-.74.08-.73.08-.73a2.52 2.52 0 0 1 1.84 1.24 2.56 2.56 0 0 0 3.5 1 2.56 2.56 0 0 1 .76-1.61c-2.67-.3-5.47-1.33-5.47-5.93a4.64 4.64 0 0 1 1.24-3.22 4.3 4.3 0 0 1 .12-3.18s1-.32 3.3 1.23a11.38 11.38 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23a4.3 4.3 0 0 1 .12 3.18 4.64 4.64 0 0 1 1.24 3.22c0 4.61-2.8 5.63-5.48 5.92a2.86 2.86 0 0 1 .82 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5z"></path>
+                </svg>
+                <a href="https://github.com/sdbernalg004-netizen" target="_blank" rel="noopener noreferrer">github.com/sdbernalg004-netizen</a>
+              </span>
+
+              <span class="meta-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="m5 8 6 6"></path>
+                  <path d="m4 14 6-6 2-3"></path>
+                  <path d="M2 5h12"></path>
+                  <path d="M7 2h1"></path>
+                  <path d="m22 22-5-10-5 10"></path>
+                  <path d="M14 18h6"></path>
+                </svg>
+                Español (Nativo) · Inglés (B1)
+              </span>
+            </div>
+
+            <div class="hero-cta no-print">
+              <a class="btn btn-primary" href="#proyectos">
+                <span>Explorar Proyectos</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M5 12h14m-7-7 7 7-7 7"></path>
+                </svg>
+              </a>
+              <a class="btn btn-secondary" href="https://github.com/sdbernalg004-netizen" target="_blank" rel="noopener noreferrer">
+                <span>Ver Perfil en GitHub</span>
+              </a>
+              <button id="hero-print-btn" class="btn btn-outline" type="button">
+                <span>Guardar CV en PDF</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Perfil Profesional -->
+    <section id="perfil" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Resumen Ejecutivo</span>
+          <h2 class="section-title">Perfil Profesional</h2>
+        </div>
+
+        <div class="summary-card">
+          <p class="summary-lead">
+            Ingeniero en Computación especializado en el diseño, desarrollo y despliegue de aplicaciones web <strong>Full-Stack</strong>, <strong>Progressive Web Apps (PWA)</strong> con soporte <em>offline</em>, sistemas empresariales de <strong>Punto de Venta (POS)</strong> e integraciones con <strong>Inteligencia Artificial</strong>. Con enfoque práctico orientado a resolver necesidades reales de negocio mediante código mantenible, arquitecturas escalables y excelente experiencia de usuario.
+          </p>
+
+          <div class="pillars-grid">
+            <div class="pillar">
+              <div class="pillar-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="12" rx="2"></rect>
+                  <path d="M2 20h20"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Desarrollo Full-Stack</h3>
+                <p>Interfaces modernas con React y TypeScript integradas con APIs REST, WebSockets en tiempo real y bases de datos SQL/NoSQL.</p>
+              </div>
+            </div>
+
+            <div class="pillar">
+              <div class="pillar-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="7" y="2" width="10" height="20" rx="2"></rect>
+                  <path d="M12 18h.01"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>PWAs Offline-First &amp; Mobile</h3>
+                <p>Aplicaciones instalables con Service Workers, operación sin conexión, licenciamiento en la nube y empaquetado Android TWA.</p>
+              </div>
+            </div>
+
+            <div class="pillar">
+              <div class="pillar-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 3v3m0 12v3M3 12h3m12 0h3m-3.64-6.36-2.12 2.12m-6.48 6.48-2.12 2.12m0-10.72 2.12 2.12m6.48 6.48 2.12 2.12"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>IA Generativa &amp; SaaS</h3>
+                <p>Integración segura de Google Gemini API, automatización conversacional, gestión de suscripciones y despliegue con Docker.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Habilidades Técnicas -->
+    <section id="habilidades" class="section">
+      <div class="container">
+        <div class="section-head-row">
+          <div class="section-header">
+            <span class="section-eyebrow">Competencias Técnicas</span>
+            <h2 class="section-title">Habilidades en Programación</h2>
+          </div>
+
+          <div class="filter-bar no-print" role="tablist" aria-label="Filtrar habilidades por categoría">
+            <button class="filter-pill is-active" type="button" data-filter="all">Todas</button>
+            <button class="filter-pill" type="button" data-filter="languages">Lenguajes</button>
+            <button class="filter-pill" type="button" data-filter="frontend">Frontend &amp; Mobile</button>
+            <button class="filter-pill" type="button" data-filter="backend">Backend &amp; Datos</button>
+            <button class="filter-pill" type="button" data-filter="cloud">IA &amp; DevOps</button>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card" data-category="languages">
+            <div class="skill-card-head">
+              <span class="skill-badge-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="m16 18 6-6-6-6M8 6l-6 6 6 6"></path>
+                </svg>
+              </span>
+              <h3>Lenguajes de Programación</h3>
+            </div>
+            <p class="skill-desc">Dominio de paradigmas orientado a objetos, programación estructurada, tipado estático y desarrollo web moderno.</p>
+            <ul class="tag-list">
+              <li class="tag tag-accent">JavaScript (ES6+)</li>
+              <li class="tag tag-accent">TypeScript</li>
+              <li class="tag tag-accent">Python</li>
+              <li class="tag tag-accent">Java</li>
+              <li class="tag">SQL</li>
+              <li class="tag">HTML5</li>
+              <li class="tag">CSS3</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-category="frontend">
+            <div class="skill-card-head">
+              <span class="skill-badge-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 2 2 7l10 5 10-5-10-5z"></path>
+                  <path d="m2 17 10 5 10-5M2 12l10 5 10-5"></path>
+                </svg>
+              </span>
+              <h3>Frontend &amp; Aplicaciones Móviles</h3>
+            </div>
+            <p class="skill-desc">Construcción de interfaces responsivas, rápidas e instalables con funcionamiento continuo incluso sin red.</p>
+            <ul class="tag-list">
+              <li class="tag tag-accent">React 19</li>
+              <li class="tag tag-accent">Tailwind CSS</li>
+              <li class="tag">Vite</li>
+              <li class="tag tag-accent">PWA (Service Workers)</li>
+              <li class="tag">Offline-First</li>
+              <li class="tag">Android TWA / APK</li>
+              <li class="tag">Diseño Responsivo</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-category="backend">
+            <div class="skill-card-head">
+              <span class="skill-badge-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M3 5v14a9 3 0 0 0 18 0V5"></path>
+                  <path d="M3 12a9 3 0 0 0 18 0"></path>
+                </svg>
+              </span>
+              <h3>Backend, APIs &amp; Bases de Datos</h3>
+            </div>
+            <p class="skill-desc">Arquitectura modular, control de acceso por roles, seguridad de sesiones y persistencia local o en la nube.</p>
+            <ul class="tag-list">
+              <li class="tag tag-accent">Node.js</li>
+              <li class="tag tag-accent">Express</li>
+              <li class="tag tag-accent">SQLite / LibSQL</li>
+              <li class="tag tag-accent">Firebase (Firestore, Auth, Functions)</li>
+              <li class="tag">WebSockets (ws)</li>
+              <li class="tag">JWT &amp; bcryptjs</li>
+              <li class="tag">APIs REST</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-category="cloud">
+            <div class="skill-card-head">
+              <span class="skill-badge-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9z"></path>
+                </svg>
+              </span>
+              <h3>IA, Automatización &amp; DevOps</h3>
+            </div>
+            <p class="skill-desc">Integración de modelos generativos, flujos automatizados para negocio y empaquetado de servicios en la nube.</p>
+            <ul class="tag-list">
+              <li class="tag tag-accent">Google Gemini API (@google/genai)</li>
+              <li class="tag">Bots &amp; Automatización SaaS</li>
+              <li class="tag">Google Apps Script</li>
+              <li class="tag tag-accent">Docker</li>
+              <li class="tag">Render</li>
+              <li class="tag">Git &amp; GitHub Pages</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experiencia y Proyectos -->
+    <section id="proyectos" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Trayectoria Práctica</span>
+          <h2 class="section-title">Experiencia en Desarrollo y Proyectos en Producción</h2>
+        </div>
+
+        <div class="experience-banner">
+          <div>
+            <h3>Desarrollador de Software Full-Stack — Soluciones Comerciales y SaaS</h3>
+            <p>México · Diseño, arquitectura, desarrollo e implementación integral de sistemas web y móviles orientados a operación comercial real.</p>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Proyecto 1 -->
+          <article class="project-card">
+            <div class="project-top">
+              <div>
+                <span class="project-type">Ecosistema SaaS · PWA + Android TWA</span>
+                <h3>AccesoQR PRO &amp; Plataforma Comercial</h3>
+              </div>
+            </div>
+            <p class="project-summary">
+              Solución completa para control de acceso y recepción digital en eventos mediante escaneo QR, compuesta por la aplicación operativa <strong>Offline-First</strong> y una landing page comercial orientada a conversión.
+            </p>
+            <ul class="project-bullets">
+              <li>Implementación de Service Worker (<code>sw.js</code>) y almacenamiento local para operar 100% sin conexión en salones y jardines.</li>
+              <li>Sistema de activación y licenciamiento en la nube con <strong>Google Apps Script</strong> y protección anti-bot.</li>
+              <li>Empaquetado móvil Android mediante <strong>Trusted Web Activity (TWA)</strong> y validación <code>assetlinks.json</code>.</li>
+              <li>Landing comercial con Skeleton Loader animado, diseño responsivo y metadatos OpenGraph para compartir en WhatsApp.</li>
+            </ul>
+            <div class="project-stack">
+              <span>JavaScript ES6+</span>
+              <span>PWA</span>
+              <span>Service Workers</span>
+              <span>Apps Script</span>
+              <span>Android TWA</span>
+              <span>HTML5 / CSS3</span>
+            </div>
+            <div class="project-links">
+              <a class="link-btn link-btn-primary" href="https://sdbernalg004-netizen.github.io/Asistencia-Fiestas-PRO/" target="_blank" rel="noopener noreferrer">
+                Demo App PWA
+              </a>
+              <a class="link-btn" href="https://sdbernalg004-netizen.github.io/VENTAS_QR_ASSIST/" target="_blank" rel="noopener noreferrer">
+                Landing Comercial
+              </a>
+              <a class="link-btn" href="https://github.com/sdbernalg004-netizen/Asistencia-Fiestas-PRO" target="_blank" rel="noopener noreferrer">
+                Repo PRO
+              </a>
+              <a class="link-btn" href="https://github.com/sdbernalg004-netizen/VENTAS_QR_ASSIST" target="_blank" rel="noopener noreferrer">
+                Repo Ventas
+              </a>
+            </div>
+          </article>
+
+          <!-- Proyecto 2 -->
+          <article class="project-card">
+            <div class="project-top">
+              <div>
+                <span class="project-type">Full-Stack · IA Generativa</span>
+                <h3>OratoriaPro — Cronómetro y Atril de Ensayos con IA</h3>
+              </div>
+            </div>
+            <p class="project-summary">
+              Plataforma web moderna para entrenamiento de oratoria que combina control preciso de tiempos, lectura en modo atril, grabación de voz y asistencia inteligente en servidor.
+            </p>
+            <ul class="project-bullets">
+              <li>Frontend reactivo en <strong>TypeScript</strong> y <strong>React 19</strong> estilizado con <strong>Tailwind CSS 4</strong> y compilado con Vite.</li>
+              <li>Integración server-side de <strong>Google Gemini API (<code>@google/genai</code>)</strong> en servidor Express para resguardar credenciales.</li>
+              <li>Importación directa de guiones <code>.docx</code> mediante Mammoth, grabador de audio integrado y persistencia en <strong>Firebase</strong>.</li>
+            </ul>
+            <div class="project-stack">
+              <span>TypeScript</span>
+              <span>React 19</span>
+              <span>Tailwind CSS 4</span>
+              <span>Express</span>
+              <span>Firebase</span>
+              <span>Gemini AI</span>
+              <span>Vite</span>
+            </div>
+            <div class="project-links">
+              <a class="link-btn link-btn-primary" href="https://github.com/sdbernalg004-netizen/Oratoria" target="_blank" rel="noopener noreferrer">
+                Ver Repositorio en GitHub
+              </a>
+            </div>
+          </article>
+
+          <!-- Proyecto 3 -->
+          <article class="project-card">
+            <div class="project-top">
+              <div>
+                <span class="project-type">Sistema Empresarial · Real-Time</span>
+                <h3>Sistema Punto de Venta (POS) Multi-Sucursal</h3>
+              </div>
+            </div>
+            <p class="project-summary">
+              Sistema POS Full-Stack diseñado con arquitectura MVC modular para operar ventas en mostrador, inventario, turnos de caja y administración comercial en tiempo real.
+            </p>
+            <ul class="project-bullets">
+              <li>Backend con <strong>Node.js</strong>, <strong>Express 5</strong> y comunicación bidireccional en tiempo real usando <strong>WebSockets (<code>ws</code>)</strong>.</li>
+              <li>Controladores dedicados para ventas, inventario, cortes de turno, créditos, promociones, facturación, analíticas y respaldos.</li>
+              <li>Seguridad con <strong>JWT</strong>, hashing <strong>bcryptjs</strong>, permisos por rol/sucursal y validación por PIN gerencial.</li>
+              <li>Persistencia flexible con <strong>SQLite / Turso LibSQL</strong> y despliegue listo para la nube con <strong>Docker</strong> y <code>render.yaml</code>.</li>
+            </ul>
+            <div class="project-stack">
+              <span>Node.js</span>
+              <span>Express 5</span>
+              <span>SQLite / LibSQL</span>
+              <span>WebSockets</span>
+              <span>JWT &amp; bcryptjs</span>
+              <span>Docker</span>
+              <span>Render</span>
+            </div>
+            <div class="project-links">
+              <a class="link-btn link-btn-primary" href="https://github.com/sdbernalg004-netizen/Punto-de-Venta" target="_blank" rel="noopener noreferrer">
+                Ver Repositorio en GitHub
+              </a>
+            </div>
+          </article>
+
+          <!-- Proyecto 4 -->
+          <article class="project-card">
+            <div class="project-top">
+              <div>
+                <span class="project-type">Automatización &amp; Cloud SaaS</span>
+                <h3>Automatización Conversacional y Plataformas Web</h3>
+              </div>
+            </div>
+            <p class="project-summary">
+              Desarrollo de soluciones de automatización para atención a clientes y plataformas web administrativas con control de acceso y suscripciones en la nube.
+            </p>
+            <ul class="project-bullets">
+              <li>Asistentes conversacionales para WhatsApp integrados con modelos generativos de <strong>Google Gemini</strong> para atención automatizada a negocios.</li>
+              <li>Arquitectura web con autenticación, reglas de seguridad y gestión de suscripciones sobre <strong>Firebase Auth, Firestore y Cloud Functions</strong>.</li>
+              <li>Aplicación de fundamentos de ingeniería de software en soluciones en <strong>Python</strong>, <strong>Java</strong> y entornos web modernos.</li>
+            </ul>
+            <div class="project-stack">
+              <span>Node.js</span>
+              <span>Python</span>
+              <span>Java</span>
+              <span>Google Gemini AI</span>
+              <span>Firebase Functions</span>
+              <span>Automatización SaaS</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formación e Idiomas -->
+    <section id="formacion" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Preparación</span>
+          <h2 class="section-title">Formación Académica e Idiomas</h2>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card">
+            <div class="edu-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+            <div>
+              <span class="edu-label">Educación Superior</span>
+              <h3>Ingeniería en Computación</h3>
+              <p class="edu-place">México</p>
+              <p class="edu-desc">Formación en arquitectura de computadoras, algoritmos y estructuras de datos, bases de datos relacionales, ingeniería de software, redes y programación orientada a objetos con Java, Python y tecnologías web.</p>
+            </div>
+          </article>
+
+          <article class="edu-card">
+            <div class="edu-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+            </div>
+            <div class="lang-wrap">
+              <span class="edu-label">Idiomas</span>
+              <h3>Comunicación Técnica y Profesional</h3>
+              <div class="lang-list">
+                <div class="lang-row">
+                  <div>
+                    <strong>Español</strong>
+                    <span>Idioma Nativo</span>
+                  </div>
+                  <span class="level-badge">Nativo</span>
+                </div>
+                <div class="lang-row">
+                  <div>
+                    <strong>Inglés</strong>
+                    <span>Lectura técnica fluida y comunicación intermedia</span>
+                  </div>
+                  <span class="level-badge level-b1">Nivel B1</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-copy">
+        <strong>Sergio David Bernal González</strong> · Ingeniero en Computación · México
+      </div>
+      <div class="footer-links no-print">
+        <a href="mailto:sdbernalg004@gmail.com">sdbernalg004@gmail.com</a>
+        <span>·</span>
+        <a href="https://github.com/sdbernalg004-netizen" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span>·</span>
+        <button id="footer-print-btn" class="text-btn" type="button">Imprimir / PDF</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
