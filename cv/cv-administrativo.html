@@ -5,107 +5,283 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CV — Sergio David Bernal González (Apoyo Administrativo y Gestión Operativa)</title>
   <style>
-    * { box-sizing: border-box; }
-    body { font-family: "Segoe UI", Arial, sans-serif; color: #111827; background: #f3f4f6; margin: 0; padding: 24px 12px; line-height: 1.45; }
-    .page { max-width: 820px; margin: 0 auto; background: #ffffff; padding: 36px 42px; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
-    .toolbar { max-width: 820px; margin: 0 auto 14px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
-    .btn { background: #1e3a8a; color: #fff; border: none; padding: 9px 16px; border-radius: 6px; font-weight: 600; cursor: pointer; text-decoration: none; font-size: 13px; }
-    .btn-alt { background: #e5e7eb; color: #111827; }
-    h1 { margin: 0; font-size: 24px; color: #0f172a; letter-spacing: -0.01em; }
-    .subtitle { margin: 4px 0 8px; font-size: 14px; font-weight: 600; color: #1d4ed8; }
-    .contact { font-size: 12.5px; color: #374151; margin-bottom: 14px; }
-    .contact a { color: #1d4ed8; text-decoration: none; }
-    h2 { font-size: 13.5px; text-transform: uppercase; letter-spacing: 0.06em; color: #1e3a8a; border-bottom: 1.5px solid #cbd5e1; padding-bottom: 4px; margin: 18px 0 10px; }
-    p { margin: 0 0 8px; font-size: 13px; }
-    .item { margin-bottom: 12px; }
-    .item-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
-    .item-title { font-weight: 700; font-size: 13.5px; color: #0f172a; }
-    .item-date { font-size: 12px; color: #475569; font-weight: 600; white-space: nowrap; }
-    .item-sub { font-size: 12.5px; color: #334155; font-weight: 600; margin-bottom: 4px; }
-    ul { margin: 4px 0 0; padding-left: 18px; font-size: 12.8px; }
-    li { margin-bottom: 3px; }
-    .skills-list p { margin-bottom: 5px; font-size: 12.8px; }
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 14px 40px;
+      background: #efefef;
+      color: #111111;
+      font-family: "Calibri", "Segoe UI", Arial, Helvetica, sans-serif;
+      font-size: 13.5px;
+      line-height: 1.42;
+    }
+
+    .controls {
+      max-width: 794px;
+      margin: 0 auto 14px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      color: #444444;
+    }
+
+    .controls a,
+    .controls button {
+      color: #111111;
+      background: #ffffff;
+      border: 1px solid #cccccc;
+      padding: 5px 11px;
+      border-radius: 3px;
+      text-decoration: none;
+      font: inherit;
+      cursor: pointer;
+    }
+
+    .controls a:hover,
+    .controls button:hover {
+      border-color: #666666;
+      background: #fafafa;
+    }
+
+    .controls-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .sheet {
+      max-width: 794px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 42px 48px;
+      border: 1px solid #dcdcdc;
+    }
+
+    header.cv-header {
+      text-align: center;
+      border-bottom: 1.5px solid #111111;
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 23px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: #000000;
+    }
+
+    .role {
+      margin: 4px 0 6px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #333333;
+    }
+
+    .contact {
+      font-size: 12.5px;
+      color: #222222;
+    }
+
+    .contact a {
+      color: #111111;
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #000000;
+      border-bottom: 1px solid #888888;
+      padding-bottom: 3px;
+      margin: 16px 0 8px;
+    }
+
+    p {
+      margin: 0 0 7px;
+    }
+
+    .entry {
+      margin-bottom: 11px;
+    }
+
+    .entry-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .entry-title {
+      font-weight: 700;
+      font-size: 13.5px;
+      color: #000000;
+    }
+
+    .entry-date {
+      font-size: 12.5px;
+      color: #333333;
+      white-space: nowrap;
+    }
+
+    .entry-org {
+      font-style: italic;
+      font-size: 13px;
+      color: #333333;
+      margin-bottom: 3px;
+    }
+
+    ul {
+      margin: 3px 0 0;
+      padding-left: 18px;
+    }
+
+    li {
+      margin-bottom: 3px;
+    }
+
+    .skill-row {
+      margin-bottom: 4px;
+    }
+
     @media print {
-      body { background: #fff; padding: 0; }
-      .toolbar { display: none; }
-      .page { box-shadow: none; border-radius: 0; padding: 18px 24px; max-width: 100%; }
+      @page {
+        size: letter;
+        margin: 12mm 14mm;
+      }
+
+      body {
+        background: #ffffff;
+        padding: 0;
+        font-size: 12.5px;
+      }
+
+      .controls {
+        display: none;
+      }
+
+      .sheet {
+        max-width: 100%;
+        border: none;
+        padding: 0;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .sheet {
+        padding: 24px 20px;
+      }
+
+      .entry-top {
+        flex-direction: column;
+        gap: 2px;
+      }
     }
   </style>
 </head>
 <body>
-  <div class="toolbar">
-    <a class="btn btn-alt" href="../index.html">← Volver al Portafolio</a>
-    <div style="display:flex; gap:8px;">
-      <a class="btn btn-alt" href="cv-ti.html">Ver Versión Programación / TI</a>
-      <button class="btn" onclick="window.print()">Guardar como PDF / Imprimir</button>
+  <div class="controls">
+    <a href="../index.html">← Volver al portafolio</a>
+    <div class="controls-group">
+      <a href="cv-ti.html">Versión Programación y TI</a>
+      <button type="button" onclick="window.print()">Imprimir / Guardar PDF</button>
     </div>
   </div>
-  <div class="page">
-    <h1>SERGIO DAVID BERNAL GONZÁLEZ</h1>
-    <div class="subtitle">Ingeniero en Computación | Apoyo Administrativo, Control Documental y Gestión Operativa</div>
-    <div class="contact">
-      Estado de México, México (Disponible para trabajo remoto) · Tel: 55 8645 1740 · Email: <a href="mailto:sdbernalg004@gmail.com">sdbernalg004@gmail.com</a><br>
-      GitHub: <a href="https://github.com/sdbernalg004-netizen">github.com/sdbernalg004-netizen</a> · Portafolio: <a href="https://sdbernalg004-netizen.github.io">sdbernalg004-netizen.github.io</a>
-    </div>
 
-    <h2>Perfil Profesional</h2>
-    <p>Ingeniero en Computación egresado de la UAEMéx con experiencia en control documental, gestión administrativa en el sector educativo y atención a clientes. Destaco por el orden en el seguimiento de expedientes, la precisión en el manejo de comprobantes y pagos, y la facilidad para dominar plataformas digitales y hojas de cálculo. Disponibilidad en modalidad remota (medio tiempo, turno matutino, turno nocturno o esquemas de 2–3 días / fines de semana).</p>
-
-    <h2>Experiencia Profesional</h2>
-
-    <div class="item">
-      <div class="item-head">
-        <span class="item-title">Auxiliar de Gestión Administrativa, Control Escolar y Apoyo Digital</span>
-        <span class="item-date">Octubre 2023 – Actualidad</span>
+  <article class="sheet">
+    <header class="cv-header">
+      <h1>Sergio David Bernal González</h1>
+      <div class="role">Ingeniero en Computación · Apoyo Administrativo, Control Documental y Gestión Operativa</div>
+      <div class="contact">
+        Estado de México, México (Disponible para trabajo remoto) · Tel: 55 8645 1740 ·
+        <a href="mailto:sdbernalg004@gmail.com">sdbernalg004@gmail.com</a> ·
+        <a href="https://github.com/sdbernalg004-netizen">github.com/sdbernalg004-netizen</a>
       </div>
-      <div class="item-sub">Universidad Tecnológica Internacional (Campus Apaxco) / UPAV</div>
-      <ul>
-        <li>Verificación, integración y seguimiento de expedientes estudiantiles y documentación de egresados en plataformas institucionales (SICEB), asegurando la integridad de los registros.</li>
-        <li>Redacción de oficios, acuses formales de entrega y reportes para la transmisión ordenada de documentos y comprobantes de pago.</li>
-        <li>Coordinación de consultas sobre calendarios de pagos y atención oportuna a usuarios.</li>
-        <li>Administración de solicitudes de propiedad, verificación y gestión de presencia digital institucional en Google Business Profile.</li>
-      </ul>
-    </div>
+    </header>
 
-    <div class="item">
-      <div class="item-head">
-        <span class="item-title">Coordinador de Servicio / Especialista en Soporte Técnico TI</span>
-        <span class="item-date">Noviembre 2025 – Actualidad</span>
+    <section>
+      <h2>Perfil Profesional</h2>
+      <p>
+        Ingeniero en Computación con experiencia en control documental, gestión administrativa en el sector educativo y atención a clientes. Destaco por el orden en el seguimiento de expedientes, la precisión en el manejo de comprobantes y pagos, y la facilidad para dominar plataformas digitales y hojas de cálculo. Disponibilidad en modalidad remota (medio tiempo, turno matutino, turno nocturno o esquemas de 2–3 días / fines de semana).
+      </p>
+    </section>
+
+    <section>
+      <h2>Experiencia Profesional</h2>
+
+      <div class="entry">
+        <div class="entry-top">
+          <span class="entry-title">Auxiliar de Gestión Administrativa, Control Escolar y Apoyo Digital</span>
+          <span class="entry-date">Octubre 2023 – Actualidad</span>
+        </div>
+        <div class="entry-org">Universidad Tecnológica Internacional (Campus Apaxco) / UPAV</div>
+        <ul>
+          <li>Verificación, integración y seguimiento de expedientes estudiantiles y documentación de egresados en plataformas institucionales (SICEB), asegurando la integridad de los registros.</li>
+          <li>Redacción de oficios, acuses formales de entrega y reportes para la transmisión ordenada de documentos y comprobantes de pago.</li>
+          <li>Coordinación de consultas sobre calendarios de pagos y atención directa a usuarios.</li>
+          <li>Administración de solicitudes de propiedad, verificación y gestión de presencia digital institucional en Google Business Profile.</li>
+        </ul>
       </div>
-      <div class="item-sub">Sistema Control Total</div>
-      <ul>
-        <li>Gestión de cotizaciones, programación de servicios, comunicación directa con clientes, registro de incidencias, control de refacciones y seguimiento postventa.</li>
-        <li>Soporte técnico a usuarios finales en diagnóstico de fallas, optimización de equipos e instalación de software de productividad (Windows, Microsoft 365, Google Workspace).</li>
-      </ul>
-    </div>
 
-    <div class="item">
-      <div class="item-head">
-        <span class="item-title">Desarrollador de Software Independiente</span>
-        <span class="item-date">Noviembre 2025 – Actualidad</span>
+      <div class="entry">
+        <div class="entry-top">
+          <span class="entry-title">Coordinador de Servicio / Especialista en Soporte Técnico TI</span>
+          <span class="entry-date">Noviembre 2025 – Actualidad</span>
+        </div>
+        <div class="entry-org">Sistema Control Total</div>
+        <ul>
+          <li>Gestión de cotizaciones, programación de servicios, comunicación directa con clientes, registro de incidencias, control de refacciones y seguimiento postventa.</li>
+          <li>Soporte técnico a usuarios finales en diagnóstico de fallas, optimización de equipos e instalación de software de productividad (Windows, Microsoft 365 y Google Workspace).</li>
+        </ul>
       </div>
-      <div class="item-sub">Remoto</div>
-      <ul>
-        <li>Construcción de un sistema de contabilidad y finanzas en PostgreSQL, integrando lógica de macros heredadas y extracción automatizada de horarios.</li>
-        <li>Desarrollo de aplicación de control de asistencias con códigos QR para eventos sociales y corporativos.</li>
-      </ul>
-    </div>
 
-    <h2>Habilidades Administrativas y Digitales</h2>
-    <div class="skills-list">
-      <p><strong>Gestión Administrativa:</strong> Control y validación de expedientes, redacción de acuses y oficios, seguimiento de pagos, captura y depuración de bases de datos.</p>
-      <p><strong>Herramientas Digitales:</strong> Microsoft Office (Excel, Word), Microsoft 365, Google Workspace, Google Business Profile, plataformas de control escolar (SICEB), PostgreSQL.</p>
-      <p><strong>Competencias:</strong> Atención a usuarios y clientes, resolución rápida de problemas técnicos básicos, autogestión y cumplimiento de objetivos en modalidad remota.</p>
-    </div>
-
-    <h2>Educación e Idiomas</h2>
-    <div class="item">
-      <div class="item-head">
-        <span class="item-title">Ingeniería en Computación — Universidad Autónoma del Estado de México (UAEMéx)</span>
-        <span class="item-date">Egreso: Agosto 2023</span>
+      <div class="entry">
+        <div class="entry-top">
+          <span class="entry-title">Desarrollador de Software Independiente</span>
+          <span class="entry-date">Noviembre 2025 – Actualidad</span>
+        </div>
+        <div class="entry-org">Remoto</div>
+        <ul>
+          <li>Construcción de un sistema de contabilidad y finanzas con base de datos en PostgreSQL, integrando lógica de macros heredadas y extracción automatizada de horarios.</li>
+          <li>Diseño y desarrollo de una aplicación de control de asistencias con acreditación digital mediante códigos QR para eventos sociales y corporativos.</li>
+        </ul>
       </div>
-      <p style="margin-top:4px;"><strong>Idiomas:</strong> Español (Nativo) · Inglés (B1 – Intermedio / Lectura técnica).</p>
-    </div>
-  </div>
+    </section>
+
+    <section>
+      <h2>Habilidades Administrativas y Digitales</h2>
+      <p class="skill-row"><strong>Gestión Administrativa:</strong> Control y validación de expedientes, redacción de acuses y oficios, seguimiento de pagos, captura y depuración de bases de datos.</p>
+      <p class="skill-row"><strong>Herramientas Digitales:</strong> Microsoft Office (Excel y Word), Microsoft 365, Google Workspace, Google Business Profile, plataformas de control escolar (SICEB) y bases de datos PostgreSQL.</p>
+      <p class="skill-row"><strong>Competencias:</strong> Atención a usuarios y clientes, resolución rápida de problemas técnicos básicos, autogestión y cumplimiento de objetivos en modalidad remota.</p>
+    </section>
+
+    <section>
+      <h2>Educación e Idiomas</h2>
+      <div class="entry">
+        <div class="entry-top">
+          <span class="entry-title">Ingeniería en Computación</span>
+          <span class="entry-date">Egreso: Agosto 2023</span>
+        </div>
+        <div class="entry-org">Universidad Autónoma del Estado de México (UAEMéx)</div>
+      </div>
+      <p><strong>Idiomas:</strong> Español (Nativo) · Inglés (B1 – Intermedio / Lectura técnica).</p>
+    </section>
+  </article>
 </body>
 </html>
