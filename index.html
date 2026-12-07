@@ -12,8 +12,8 @@
   <meta property="og:url" content="https://sdbernalg004-netizen.github.io/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3">
   <script>
     (function () {
       try {
@@ -37,7 +37,7 @@
         <a href="#proyectos">Proyectos</a>
         <a href="#habilidades">Habilidades</a>
         <a href="#formacion">Formación</a>
-        <button id="theme-toggle" class="nav-btn" type="button" aria-label="Cambiar tema">Tema oscuro</button>
+        <button id="theme-toggle" class="btn-ghost-sm" type="button" aria-label="Cambiar tema">Tema oscuro</button>
       </nav>
     </div>
   </header>
@@ -45,18 +45,23 @@
   <main id="main-content" class="wrap">
     <!-- Presentación -->
     <section id="top" class="intro">
+      <div class="intro-kicker">Ingeniería en Computación · UAEMéx</div>
       <h1>Sergio David Bernal González</h1>
       <p class="subtitle" id="hero-role-text">
-        Ingeniero en Computación · Desarrollo de Software, Bases de Datos y Soporte Técnico TI
+        Desarrollo de Software, Bases de Datos y Soporte Técnico TI
       </p>
 
-      <div class="contact-lines">
-        <div>Estado de México, México · Disponible para trabajo remoto (medio tiempo, matutino, nocturno o 2–3 días / fines de semana)</div>
-        <div class="contact-links">
-          <a href="mailto:sdbernalg004@gmail.com">sdbernalg004@gmail.com</a>
-          <button id="copy-email-btn" class="inline-action no-print" type="button" data-email="sdbernalg004@gmail.com">
-            <span id="copy-email-label">copiar</span>
-          </button>
+      <div class="contact-panel">
+        <div class="contact-row">
+          <span>Estado de México, México · Modalidad remota (medio tiempo, matutino, nocturno o 2–3 días / fines de semana)</span>
+        </div>
+        <div class="contact-row contact-items">
+          <span class="contact-group">
+            <a href="mailto:sdbernalg004@gmail.com">sdbernalg004@gmail.com</a>
+            <button id="copy-email-btn" class="chip-btn no-print" type="button" data-email="sdbernalg004@gmail.com">
+              <span id="copy-email-label">Copiar</span>
+            </button>
+          </span>
           <span class="sep">·</span>
           <a href="tel:+525586451740">55 8645 1740</a>
           <span class="sep">·</span>
@@ -66,176 +71,185 @@
         </div>
       </div>
 
-      <div class="cv-bar no-print">
-        <span class="cv-bar-label">CV listo para imprimir / PDF:</span>
-        <a href="cv/cv-ti.html">Versión Programación y Soporte TI</a>
-        <span class="sep">·</span>
-        <a href="cv/cv-administrativo.html">Versión Administrativa y Operativa</a>
-        <span class="sep">·</span>
-        <button id="print-cv-btn" class="inline-action" type="button">Imprimir esta página</button>
+      <div class="cta-row no-print">
+        <a class="btn-solid" href="cv/cv-ti.html">CV Programación y TI →</a>
+        <a class="btn-soft" href="cv/cv-administrativo.html">CV Administrativo →</a>
+        <button id="print-cv-btn" class="btn-outline" type="button">Guardar / Imprimir PDF</button>
       </div>
     </section>
 
     <!-- Perfil -->
     <section id="perfil" class="block">
       <div class="block-head">
-        <h2>Perfil</h2>
-        <div class="focus-tabs no-print" role="tablist" aria-label="Enfoque profesional">
-          <button class="focus-tab is-active" type="button" data-focus-target="ti">Programación y Soporte TI</button>
-          <button class="focus-tab" type="button" data-focus-target="admin">Administrativo y Operativo</button>
+        <h2>Perfil Profesional</h2>
+        <div class="segmented no-print" role="tablist" aria-label="Enfoque profesional">
+          <button class="seg-btn is-active" type="button" data-focus-target="ti">Programación y Soporte TI</button>
+          <button class="seg-btn" type="button" data-focus-target="admin">Administrativo y Operativo</button>
         </div>
       </div>
 
-      <p class="lead-text" id="summary-lead-ti">
-        Ingeniero en Computación egresado de la Universidad Autónoma del Estado de México (UAEMéx) con experiencia práctica en desarrollo de software a la medida, bases de datos relacionales (PostgreSQL, SQLite) y soporte técnico de hardware y software. Enfocado en diagnosticar y resolver incidencias técnicas de forma ágil, así como en crear herramientas digitales que automatizan procesos operativos.
-      </p>
+      <div class="profile-box">
+        <p class="lead-text" id="summary-lead-ti">
+          Ingeniero en Computación egresado de la Universidad Autónoma del Estado de México (UAEMéx) con experiencia práctica en desarrollo de software a la medida, bases de datos relacionales (PostgreSQL, SQLite) y soporte técnico de hardware y software. Enfocado en diagnosticar y resolver incidencias técnicas de forma ágil, así como en crear herramientas digitales que automatizan procesos operativos.
+        </p>
 
-      <p class="lead-text is-hidden" id="summary-lead-admin">
-        Ingeniero en Computación egresado de la Universidad Autónoma del Estado de México (UAEMéx) con experiencia en control documental, gestión administrativa en el sector educativo y atención a clientes. Destaco por el orden en el seguimiento de expedientes, la precisión en el manejo de comprobantes y pagos, y la facilidad para dominar plataformas digitales y hojas de cálculo.
-      </p>
+        <p class="lead-text is-hidden" id="summary-lead-admin">
+          Ingeniero en Computación egresado de la Universidad Autónoma del Estado de México (UAEMéx) con experiencia en control documental, gestión administrativa en el sector educativo y atención a clientes. Destaco por el orden en el seguimiento de expedientes, la precisión en el manejo de comprobantes y pagos, y la facilidad para dominar plataformas digitales y hojas de cálculo.
+        </p>
+      </div>
     </section>
 
     <!-- Experiencia -->
     <section id="experiencia" class="block">
       <h2>Experiencia Profesional</h2>
 
-      <article class="entry">
-        <div class="entry-head">
-          <div>
-            <h3>Desarrollador de Software Independiente</h3>
-            <div class="entry-org">Modalidad Remota</div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="entry-head">
+            <div>
+              <h3>Desarrollador de Software Independiente</h3>
+              <div class="entry-org">Modalidad Remota</div>
+            </div>
+            <span class="entry-date">Nov 2025 – Actualidad</span>
           </div>
-          <span class="entry-date">Noviembre 2025 – Actualidad</span>
-        </div>
-        <ul>
-          <li>Diseño y desarrollo de una aplicación de control de asistencias con acreditación digital mediante códigos QR para recintos de eventos sociales y corporativos.</li>
-          <li>Construcción de un sistema de contabilidad y finanzas con arquitectura de bases de datos en PostgreSQL, integrando lógica de macros heredadas y extracción automatizada de horarios.</li>
-          <li>Gestión de desarrollo backend y control de versiones con Node.js y GitHub, integrando herramientas modernas de IA para agilizar ciclos de desarrollo.</li>
-        </ul>
-      </article>
+          <ul>
+            <li>Diseño y desarrollo de una aplicación de control de asistencias con acreditación digital mediante códigos QR para recintos de eventos sociales y corporativos.</li>
+            <li>Construcción de un sistema de contabilidad y finanzas con arquitectura de bases de datos en PostgreSQL, integrando lógica de macros heredadas y extracción automatizada de horarios.</li>
+            <li>Gestión de desarrollo backend y control de versiones con Node.js y GitHub, integrando herramientas modernas de IA para agilizar ciclos de desarrollo.</li>
+          </ul>
+        </article>
 
-      <article class="entry">
-        <div class="entry-head">
-          <div>
-            <h3>Especialista en Soporte Técnico TI / Coordinador de Servicio</h3>
-            <div class="entry-org">Sistema Control Total</div>
+        <article class="timeline-item">
+          <div class="entry-head">
+            <div>
+              <h3>Especialista en Soporte Técnico TI / Coordinador de Servicio</h3>
+              <div class="entry-org">Sistema Control Total</div>
+            </div>
+            <span class="entry-date">Nov 2025 – Actualidad</span>
           </div>
-          <span class="entry-date">Noviembre 2025 – Actualidad</span>
-        </div>
-        <ul>
-          <li><strong>Soporte TI:</strong> diagnóstico de fallas, mantenimiento preventivo y correctivo de equipos de cómputo, reemplazo de componentes de hardware (teclados y piezas internas), optimización de rendimiento e instalación y configuración de sistemas operativos, controladores y software de productividad.</li>
-          <li><strong>Coordinación operativa:</strong> elaboración de cotizaciones, programación de servicios, comunicación directa con clientes, registro de incidencias, control de refacciones y seguimiento postventa.</li>
-        </ul>
-      </article>
+          <ul>
+            <li><strong>Soporte TI:</strong> diagnóstico de fallas, mantenimiento preventivo y correctivo de equipos de cómputo, reemplazo de componentes de hardware (teclados y piezas internas), optimización de rendimiento e instalación y configuración de sistemas operativos, controladores y software de productividad.</li>
+            <li><strong>Coordinación operativa:</strong> elaboración de cotizaciones, programación de servicios, comunicación directa con clientes, registro de incidencias, control de refacciones y seguimiento postventa.</li>
+          </ul>
+        </article>
 
-      <article class="entry">
-        <div class="entry-head">
-          <div>
-            <h3>Auxiliar de Gestión Administrativa, Control Escolar y Apoyo Digital</h3>
-            <div class="entry-org">Universidad Tecnológica Internacional (Campus Apaxco) / UPAV</div>
+        <article class="timeline-item">
+          <div class="entry-head">
+            <div>
+              <h3>Auxiliar de Gestión Administrativa, Control Escolar y Apoyo Digital</h3>
+              <div class="entry-org">Universidad Tecnológica Internacional (Campus Apaxco) / UPAV</div>
+            </div>
+            <span class="entry-date">Oct 2023 – Actualidad</span>
           </div>
-          <span class="entry-date">Octubre 2023 – Actualidad</span>
-        </div>
-        <ul>
-          <li>Verificación, integración y seguimiento de expedientes estudiantiles y documentación de egresados en plataformas institucionales (SICEB), asegurando la integridad de los registros.</li>
-          <li>Redacción de oficios, acuses formales de entrega y reportes para la transmisión ordenada de documentos y comprobantes de pago, así como coordinación de consultas sobre calendarios de pagos.</li>
-          <li>Administración de solicitudes de propiedad, verificación y gestión de presencia digital institucional en Google Business Profile.</li>
-        </ul>
-      </article>
+          <ul>
+            <li>Verificación, integración y seguimiento de expedientes estudiantiles y documentación de egresados en plataformas institucionales (SICEB), asegurando la integridad de los registros.</li>
+            <li>Redacción de oficios, acuses formales de entrega y reportes para la transmisión ordenada de documentos y comprobantes de pago, así como coordinación de consultas sobre calendarios de pagos.</li>
+            <li>Administración de solicitudes de propiedad, verificación y gestión de presencia digital institucional en Google Business Profile.</li>
+          </ul>
+        </article>
+      </div>
     </section>
 
     <!-- Proyectos -->
     <section id="proyectos" class="block">
       <h2>Proyectos Seleccionados</h2>
 
-      <article class="project-row">
-        <div class="project-head">
-          <h3>AccesoQR PRO — Control de Asistencias con Códigos QR</h3>
-          <div class="project-links">
-            <a href="https://sdbernalg004-netizen.github.io/Asistencia-Fiestas-PRO/" target="_blank" rel="noopener noreferrer">Demo</a>
-            <span class="sep">·</span>
-            <a href="https://sdbernalg004-netizen.github.io/VENTAS_QR_ASSIST/" target="_blank" rel="noopener noreferrer">Landing</a>
-            <span class="sep">·</span>
-            <a href="https://github.com/sdbernalg004-netizen/Asistencia-Fiestas-PRO" target="_blank" rel="noopener noreferrer">Código</a>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-meta">
+            <span class="project-num">01</span>
+            <span class="project-tag">PWA · Offline-First</span>
           </div>
-        </div>
-        <p>
-          Aplicación web progresiva (PWA) con funcionamiento <em>offline-first</em> para acreditación digital en salones y eventos sin conexión estable. Incluye Service Worker, validación de licencias mediante Google Apps Script, empaquetado Android TWA y landing page comercial.
-        </p>
-        <div class="tech-line">JavaScript ES6+ · PWA · Service Worker · Google Apps Script · Android TWA · HTML5 / CSS3</div>
-      </article>
+          <h3>AccesoQR PRO — Control de Asistencias con QR</h3>
+          <p>
+            Acreditación digital para salones y eventos sin conexión estable. Incluye Service Worker, validación de licencias con Google Apps Script, empaquetado Android TWA y landing comercial.
+          </p>
+          <div class="tech-line">JavaScript · PWA · Service Worker · Apps Script · Android TWA</div>
+          <div class="project-actions">
+            <a class="action-link action-primary" href="https://sdbernalg004-netizen.github.io/Asistencia-Fiestas-PRO/" target="_blank" rel="noopener noreferrer">Demo ↗</a>
+            <a class="action-link" href="https://sdbernalg004-netizen.github.io/VENTAS_QR_ASSIST/" target="_blank" rel="noopener noreferrer">Landing ↗</a>
+            <a class="action-link" href="https://github.com/sdbernalg004-netizen/Asistencia-Fiestas-PRO" target="_blank" rel="noopener noreferrer">Código ↗</a>
+          </div>
+        </article>
 
-      <article class="project-row">
-        <div class="project-head">
+        <article class="project-card">
+          <div class="project-meta">
+            <span class="project-num">02</span>
+            <span class="project-tag">PostgreSQL · Automatización</span>
+          </div>
           <h3>Sistema de Contabilidad y Finanzas</h3>
-          <div class="project-links">
-            <a href="casos/contabilidad-postgresql.html">Leer nota técnica y esquema SQL</a>
+          <p>
+            Migración de reglas de cálculo desde libros de Excel con macros heredadas hacia una base de datos relacional en PostgreSQL con extracción automatizada de horarios y control de duplicados.
+          </p>
+          <div class="tech-line">PostgreSQL · SQL · Node.js · Migración de macros</div>
+          <div class="project-actions">
+            <a class="action-link action-primary" href="casos/contabilidad-postgresql.html">Nota técnica y SQL →</a>
           </div>
-        </div>
-        <p>
-          Migración de reglas de cálculo desde libros de Excel con macros heredadas hacia una base de datos relacional en PostgreSQL. Automatiza la extracción de horarios, bloquea duplicados por periodo y mantiene trazabilidad contable por movimiento.
-        </p>
-        <div class="tech-line">PostgreSQL · SQL · Node.js · Migración de macros · Automatización</div>
-      </article>
+        </article>
 
-      <article class="project-row">
-        <div class="project-head">
+        <article class="project-card">
+          <div class="project-meta">
+            <span class="project-num">03</span>
+            <span class="project-tag">Backend · Tiempo Real</span>
+          </div>
           <h3>Sistema Punto de Venta (POS) Multi-Sucursal</h3>
-          <div class="project-links">
-            <a href="https://github.com/sdbernalg004-netizen/Punto-de-Venta" target="_blank" rel="noopener noreferrer">Código en GitHub</a>
+          <p>
+            Arquitectura MVC para operar ventas, inventario, turnos de caja, créditos, promociones y facturación en tiempo real con WebSockets, autenticación JWT, roles por sucursal y Docker.
+          </p>
+          <div class="tech-line">Node.js · Express 5 · SQLite / LibSQL · WebSockets · Docker</div>
+          <div class="project-actions">
+            <a class="action-link action-primary" href="https://github.com/sdbernalg004-netizen/Punto-de-Venta" target="_blank" rel="noopener noreferrer">Ver en GitHub ↗</a>
           </div>
-        </div>
-        <p>
-          Sistema POS con arquitectura MVC para operar ventas, inventario, turnos de caja, créditos, promociones y facturación en tiempo real mediante WebSockets. Implementa autenticación JWT, roles por sucursal, PIN gerencial y contenedor Docker.
-        </p>
-        <div class="tech-line">Node.js · Express 5 · SQLite / Turso LibSQL · WebSockets · JWT · Docker</div>
-      </article>
+        </article>
 
-      <article class="project-row">
-        <div class="project-head">
-          <h3>OratoriaPro — Cronómetro y Atril de Ensayos con IA</h3>
-          <div class="project-links">
-            <a href="https://github.com/sdbernalg004-netizen/Oratoria" target="_blank" rel="noopener noreferrer">Código en GitHub</a>
+        <article class="project-card">
+          <div class="project-meta">
+            <span class="project-num">04</span>
+            <span class="project-tag">Full-Stack · IA</span>
           </div>
-        </div>
-        <p>
-          Aplicación web para ensayo de discursos con cronómetro, modo atril, importación de guiones <code>.docx</code>, grabación de audio en el navegador y asistencia con Google Gemini API ejecutada desde servidor Express.
-        </p>
-        <div class="tech-line">TypeScript · React 19 · Express · Firebase · Google Gemini API · Vite</div>
-      </article>
+          <h3>OratoriaPro — Cronómetro y Atril con IA</h3>
+          <p>
+            Herramienta para ensayo de discursos con cronómetro, modo atril, importación de guiones <code>.docx</code>, grabación de voz y asistencia de Google Gemini ejecutada desde servidor Express.
+          </p>
+          <div class="tech-line">TypeScript · React 19 · Express · Firebase · Gemini API</div>
+          <div class="project-actions">
+            <a class="action-link action-primary" href="https://github.com/sdbernalg004-netizen/Oratoria" target="_blank" rel="noopener noreferrer">Ver en GitHub ↗</a>
+          </div>
+        </article>
+      </div>
     </section>
 
     <!-- Habilidades -->
     <section id="habilidades" class="block">
       <h2>Habilidades</h2>
-      <dl class="skills-dl">
-        <div class="skills-pair">
-          <dt>Lenguajes</dt>
-          <dd>JavaScript (ES6+), TypeScript, C (estructuras de datos y gestión de memoria), SQL; formación académica en Python y Java; HTML5 y CSS3.</dd>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Lenguajes</h3>
+          <p>JavaScript (ES6+), TypeScript, C (estructuras de datos y gestión de memoria), SQL; formación académica en Python y Java; HTML5 y CSS3.</p>
         </div>
-        <div class="skills-pair">
-          <dt>Backend y Bases de Datos</dt>
-          <dd>Node.js, Express, PostgreSQL, SQLite / LibSQL, Firebase (Firestore y Auth), APIs REST, WebSockets, JWT, Docker, Git y GitHub.</dd>
+        <div class="skill-group">
+          <h3>Backend y Bases de Datos</h3>
+          <p>Node.js, Express, PostgreSQL, SQLite / LibSQL, Firebase (Firestore y Auth), APIs REST, WebSockets, JWT, Docker, Git y GitHub.</p>
         </div>
-        <div class="skills-pair">
-          <dt>Frontend y Web</dt>
-          <dd>React 19, Progressive Web Apps (Service Workers, Offline-First), Tailwind CSS, Vite, Android TWA, Google Apps Script.</dd>
+        <div class="skill-group">
+          <h3>Frontend y Web</h3>
+          <p>React 19, Progressive Web Apps (Service Workers, Offline-First), Tailwind CSS, Vite, Android TWA y Google Apps Script.</p>
         </div>
-        <div class="skills-pair">
-          <dt>Soporte Técnico TI</dt>
-          <dd>Diagnóstico de hardware y software, mantenimiento preventivo y correctivo, instalación y actualización de Windows, Microsoft 365, Google Workspace y soporte remoto a usuarios.</dd>
+        <div class="skill-group">
+          <h3>Soporte Técnico TI</h3>
+          <p>Diagnóstico de hardware y software, mantenimiento preventivo y correctivo, Windows, Microsoft 365, Google Workspace y soporte remoto.</p>
         </div>
-        <div class="skills-pair">
-          <dt>Gestión Administrativa</dt>
-          <dd>Control y validación de expedientes, redacción de acuses y oficios, seguimiento de pagos y comprobantes, Excel y Word, Google Business Profile, plataforma SICEB y autogestión remota.</dd>
+        <div class="skill-group skill-group-full">
+          <h3>Gestión Administrativa y Operativa</h3>
+          <p>Control y validación de expedientes, redacción de acuses y oficios, seguimiento de pagos y comprobantes, Excel y Word, Google Business Profile, plataforma SICEB y autogestión remota.</p>
         </div>
-      </dl>
+      </div>
     </section>
 
     <!-- Formación -->
     <section id="formacion" class="block">
       <h2>Formación Académica e Idiomas</h2>
-      <div class="entry">
+      <div class="edu-box">
         <div class="entry-head">
           <div>
             <h3>Ingeniería en Computación</h3>
@@ -246,8 +260,8 @@
         <p class="edu-note">
           Formación en estructuras de datos y gestión de memoria en C, programación orientada a objetos con Java y Python, bases de datos relacionales, arquitectura de computadoras, redes e ingeniería de software.
         </p>
+        <div class="lang-line"><strong>Idiomas:</strong> Español (Nativo) · Inglés (B1 – Intermedio / Lectura técnica)</div>
       </div>
-      <p class="lang-line"><strong>Idiomas:</strong> Español (Nativo) · Inglés (B1 – Intermedio / Lectura técnica).</p>
     </section>
   </main>
 
@@ -264,6 +278,6 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>

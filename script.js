@@ -4,7 +4,7 @@
   var copyEmailBtn = document.getElementById("copy-email-btn");
   var copyEmailLabel = document.getElementById("copy-email-label");
   var printBtn = document.getElementById("print-cv-btn");
-  var focusTabs = document.querySelectorAll(".focus-tab");
+  var focusTabs = document.querySelectorAll(".seg-btn");
   var leadTi = document.getElementById("summary-lead-ti");
   var leadAdmin = document.getElementById("summary-lead-admin");
   var heroRoleText = document.getElementById("hero-role-text");
@@ -32,9 +32,11 @@
     copyEmailBtn.addEventListener("click", function () {
       var email = copyEmailBtn.getAttribute("data-email") || "sdbernalg004@gmail.com";
       var done = function () {
-        copyEmailLabel.textContent = "copiado";
+        copyEmailBtn.classList.add("is-copied");
+        copyEmailLabel.textContent = "Copiado";
         setTimeout(function () {
-          copyEmailLabel.textContent = "copiar";
+          copyEmailBtn.classList.remove("is-copied");
+          copyEmailLabel.textContent = "Copiar";
         }, 1800);
       };
 
@@ -82,8 +84,8 @@
       if (heroRoleText) {
         heroRoleText.textContent =
           target === "admin"
-            ? "Ingeniero en Computación · Gestión Administrativa, Control Escolar y Apoyo Digital"
-            : "Ingeniero en Computación · Desarrollo de Software, Bases de Datos y Soporte Técnico TI";
+            ? "Gestión Administrativa, Control Escolar y Apoyo Digital"
+            : "Desarrollo de Software, Bases de Datos y Soporte Técnico TI";
       }
     });
   });
