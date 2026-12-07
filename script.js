@@ -10,6 +10,10 @@
   ];
   var filterButtons = document.querySelectorAll(".filter-pill");
   var skillCards = document.querySelectorAll(".skill-card");
+  var focusButtons = document.querySelectorAll(".focus-btn");
+  var leadTi = document.getElementById("summary-lead-ti");
+  var leadAdmin = document.getElementById("summary-lead-admin");
+  var heroRoleText = document.getElementById("hero-role-text");
 
   if (themeToggle) {
     themeToggle.addEventListener("click", function () {
@@ -75,6 +79,26 @@
         var cat = card.getAttribute("data-category");
         card.classList.toggle("is-hidden", selected !== "all" && cat !== selected);
       });
+    });
+  });
+
+  focusButtons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var target = btn.getAttribute("data-focus-target") || "ti";
+      root.setAttribute("data-focus", target);
+      focusButtons.forEach(function (b) {
+        b.classList.toggle("is-active", b === btn);
+      });
+      if (leadTi && leadAdmin) {
+        leadTi.classList.toggle("is-hidden", target !== "ti");
+        leadAdmin.classList.toggle("is-hidden", target !== "admin");
+      }
+      if (heroRoleText) {
+        heroRoleText.textContent =
+          target === "admin"
+            ? "Ingeniero en Computación · Gestión Administrativa, Control Escolar y Apoyo Digital"
+            : "Ingeniero en Computación · Desarrollador Backend & Full-Stack · Soporte Técnico TI";
+      }
     });
   });
 })();
