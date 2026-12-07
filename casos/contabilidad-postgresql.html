@@ -5,14 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Migración de control financiero a PostgreSQL — Sergio David Bernal González</title>
   <meta name="description" content="Nota técnica sobre la migración de lógica de macros de Excel y extracción de horarios a una base de datos relacional en PostgreSQL.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #ffffff;
+      --bg: #fafaf8;
       --text: #1c1917;
       --muted: #57534e;
-      --border: #e7e5e4;
-      --code-bg: #f5f5f4;
-      --link: #1d4ed8;
+      --border: #e5e4e0;
+      --code-bg: #f1f0ec;
+      --link: #1f4e5f;
     }
 
     * {
@@ -23,7 +26,7 @@
       margin: 0;
       background: var(--bg);
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       font-size: 16px;
       line-height: 1.7;
       -webkit-font-smoothing: antialiased;
@@ -80,7 +83,7 @@
     }
 
     h1 {
-      font-family: Georgia, "Times New Roman", serif;
+      font-family: "Source Serif 4", Georgia, serif;
       font-size: 32px;
       line-height: 1.25;
       font-weight: 700;
@@ -97,7 +100,7 @@
     }
 
     h2 {
-      font-family: Georgia, "Times New Roman", serif;
+      font-family: "Source Serif 4", Georgia, serif;
       font-size: 22px;
       font-weight: 700;
       margin: 36px 0 12px;
@@ -118,7 +121,7 @@
     }
 
     code {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       font-size: 0.88em;
       background: var(--code-bg);
       padding: 2px 5px;
